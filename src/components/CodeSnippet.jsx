@@ -1,7 +1,9 @@
-import SyntaxHighlighter from 'react-syntax-highlighter';
+import SyntaxHighlighter from 'react-syntax-highlighter/dist/esm/light';
 import { atomOneDark } from 'react-syntax-highlighter/dist/esm/styles/hljs';
+import javascript from 'react-syntax-highlighter/dist/esm/languages/hljs/javascript';
 import { FaCopy } from 'react-icons/fa';
 
+SyntaxHighlighter.registerLanguage('javascript', javascript);
 
 export default function CodeSnippet({ language, code }) {
   const copyToClipboard = () => {

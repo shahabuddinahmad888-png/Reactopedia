@@ -153,7 +153,7 @@ export default function Home() {
           the real DOM.
         </p>
         <CodeSnippet
-          language="jsx"
+          language="javascript"
           code={`function Example() {
   const [count, setCount] = useState(0);
 

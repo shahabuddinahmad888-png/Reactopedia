@@ -1,7 +1,6 @@
 import { useParams, Link } from 'react-router-dom';
 import { useState } from 'react';
-import { db } from '../firebase'; // <-- import Firestore instance
-import { doc, updateDoc } from 'firebase/firestore';
+import { getDb } from '../firebase';
 import { sampleArticles } from '../data/sampleData';
 import './ArticleDetail.css';
 
@@ -17,6 +16,9 @@ export default function ArticleDetail() {
   // Save to Firestore
   const handleSave = async () => {
     try {
+      const db = await getDb();
+      if (!db) throw new Error("Firebase is not configured.");
+      const { doc, updateDoc } = await import('firebase/firestore');
       const articleRef = doc(db, "articles", article.id); // assumes article.id matches Firestore doc id
       await updateDoc(articleRef, { content: editedContent });
       setIsEditing(false);

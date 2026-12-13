@@ -1,5 +1,4 @@
 import { initializeApp, getApps, getApp } from "firebase/app";
-import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
@@ -14,7 +13,12 @@ const firebaseConfig = {
 
 const isFirebaseConfigured = Boolean(firebaseConfig.apiKey && firebaseConfig.authDomain && firebaseConfig.projectId && firebaseConfig.appId);
 const app = isFirebaseConfigured ? (getApps().length ? getApp() : initializeApp(firebaseConfig)) : null;
-const db = app ? getFirestore(app) : null;
 const auth = app ? getAuth(app) : null;
 
-export { app, db, auth, isFirebaseConfigured };
+async function getDb() {
+  if (!app) return null;
+  const { getFirestore } = await import("firebase/firestore");
+  return getFirestore(app);
+}
+
+export { app, auth, getDb, isFirebaseConfigured };
