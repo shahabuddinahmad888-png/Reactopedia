@@ -88,9 +88,17 @@
 }
 
 .about-image img {
+  display: block;
   width: 100%;
+  aspect-ratio: 1.4;
   border-radius: var(--radius);
   object-fit: cover;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+  transform: translateY(-4px);
 }
 
 .about-text {
@@ -247,4 +255,29 @@
   margin-top: 1rem;
   color: var(--secondary-text);
   font-size: 1rem;
+}
+
+@media (max-width: 640px) {
+  .about-container {
+    padding: 1rem;
+  }
+
+  .about-section,
+  .about-section.reverse {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.25rem;
+    gap: 1.25rem;
+  }
+
+  .about-image,
+  .about-text {
+    flex: auto;
+    min-width: 0;
+  }
+
+  .stats {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }

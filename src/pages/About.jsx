@@ -1,6 +1,8 @@
 import { useContext } from 'react';
 import { ThemeContext } from '../context/ThemeContext';
 import { FaGithub, FaEnvelope } from 'react-icons/fa';
+import storyIllustration from '../img/story-illustration.svg';
+import missionIllustration from '../img/mission-illustration.svg';
 import './About.css';
 
 const About = () => {
@@ -38,7 +40,7 @@ const About = () => {
         {/* Our Story Section */}
         <div className="about-section">
           <div className="about-image">
-            <img src="/src/img/tech1.jpeg" alt="Our Story" />
+            <img src={storyIllustration} alt="An illustrated code editor and React learning journey" />
           </div>
           <div className="about-text">
             <h2>Our Story</h2>
@@ -62,7 +64,7 @@ const About = () => {
         {/* Our Mission Section */}
         <div className="about-section reverse">
           <div className="about-image">
-            <img src="/src/img/tech2.jpg" alt="Our Mission" />
+            <img src={missionIllustration} alt="An illustrated path connecting React learning goals" />
           </div>
           <div className="about-text">
             <h2>Our Mission</h2>

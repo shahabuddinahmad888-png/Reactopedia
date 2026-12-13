@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="510" viewBox="0 0 720 510" fill="none">
+  <defs>
+    <linearGradient id="background" x1="58" y1="30" x2="680" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="225" y1="124" x2="527" y2="365" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#312E81"/>
+      <stop offset="1" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="book" x1="162" y1="345" x2="560" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="510" rx="28" fill="url(#background)"/>
+  <circle cx="598" cy="112" r="51" fill="#A5B4FC" fill-opacity=".55"/>
+  <circle cx="116" cy="137" r="24" fill="#C4B5FD" fill-opacity=".7"/>
+  <path d="M92 310C135 241 176 219 218 200M527 130c34 8 62 25 86 53" stroke="#818CF8" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <rect x="174" y="98" width="372" height="271" rx="20" fill="#1E1B4B" fill-opacity=".14"/>
+  <rect x="164" y="84" width="372" height="271" rx="20" fill="url(#screen)"/>
+  <path d="M164 104a20 20 0 0 1 20-20h332a20 20 0 0 1 20 20v31H164v-31Z" fill="#312E81"/>
+  <circle cx="190" cy="109" r="6" fill="#FCA5A5"/>
+  <circle cx="211" cy="109" r="6" fill="#FCD34D"/>
+  <circle cx="232" cy="109" r="6" fill="#86EFAC"/>
+  <rect x="191" y="165" width="24" height="5" rx="2.5" fill="#A5B4FC"/>
+  <rect x="228" y="165" width="88" height="5" rx="2.5" fill="#C4B5FD"/>
+  <rect x="211" y="187" width="78" height="5" rx="2.5" fill="#67E8F9"/>
+  <rect x="300" y="187" width="116" height="5" rx="2.5" fill="#A5B4FC"/>
+  <rect x="211" y="209" width="46" height="5" rx="2.5" fill="#F9A8D4"/>
+  <rect x="267" y="209" width="129" height="5" rx="2.5" fill="#C4B5FD"/>
+  <rect x="191" y="231" width="91" height="5" rx="2.5" fill="#A5B4FC"/>
+  <rect x="290" y="231" width="71" height="5" rx="2.5" fill="#67E8F9"/>
+  <rect x="211" y="253" width="112" height="5" rx="2.5" fill="#C4B5FD"/>
+  <rect x="331" y="253" width="63" height="5" rx="2.5" fill="#F9A8D4"/>
+  <rect x="191" y="275" width="52" height="5" rx="2.5" fill="#67E8F9"/>
+  <rect x="251" y="275" width="148" height="5" rx="2.5" fill="#A5B4FC"/>
+  <g transform="translate(432 173)">
+    <ellipse cx="34" cy="31" rx="34" ry="12" stroke="#67E8F9" stroke-width="4"/>
+    <ellipse cx="34" cy="31" rx="34" ry="12" transform="rotate(60 34 31)" stroke="#A5B4FC" stroke-width="4"/>
+    <ellipse cx="34" cy="31" rx="34" ry="12" transform="rotate(120 34 31)" stroke="#C4B5FD" stroke-width="4"/>
+    <circle cx="34" cy="31" r="5" fill="#F9A8D4"/>
+  </g>
+  <path d="M150 365c63-28 122-28 183 0 63-28 123-28 186 0v67c-63-28-123-28-186 0-61-28-120-28-183 0v-67Z" fill="url(#book)" stroke="#818CF8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M333 365v67M177 383c42-14 80-14 116 0M177 402c42-14 80-14 116 0M382 383c42-14 80-14 116 0M382 402c42-14 80-14 116 0" stroke="#A5B4FC" stroke-width="4" stroke-linecap="round"/>
+  <path d="m113 227 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2 7-15Z" fill="#FBBF24"/>
+  <path d="m600 264 5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2 5-10Z" fill="#F472B6"/>
+</svg>
